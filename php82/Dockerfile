@@ -25,11 +25,11 @@ ARG PHP_CFLAGS="-fstack-protector-strong -fpic -fpie -O2 -D_LARGEFILE_SOURCE -D_
 ARG PHP_CPPFLAGS="$PHP_CFLAGS"
 ARG PHP_LDFLAGS="-Wl,-O1 -Wl,--hash-style=both -pie"
 
-ARG GPG_KEYS="286AF1F9897469DC"
+ARG GPG_KEYS="659A97C9CF2A795A"
 
-ARG PHP_URL="https://www.php.net/distributions/php-8.2.36.tar.xz"
-ARG PHP_ASC_URL="https://www.php.net/distributions/php-8.2.36.tar.xz.asc"
-ARG PHP_SHA256="df50a00d2b453096608bf2bd98a9fab9a3df8678a77b93011b65c3cfe9a018fa"
+ARG PHP_URL="https://www.php.net/distributions/php-8.2.37.tar.xz"
+ARG PHP_ASC_URL="https://www.php.net/distributions/php-8.2.37.tar.xz.asc"
+ARG PHP_SHA256="aa378de49f461ec66f17e9f6ed6df755452744680fad67275df60e70b40c4263"
 ARG PHP_MD5=""
 
 COPY docker-php-source /usr/bin/
